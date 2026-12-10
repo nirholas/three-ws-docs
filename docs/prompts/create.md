@@ -12,7 +12,7 @@ The free, keyless text to GLB lane, with the polling your agent usually gets wro
 **Returns:** A downloadable GLB, a viewer link, and an AR link that opens on a phone.
 
 ```text
-Make me a 3D model of <a weathered brass diving helmet>. Use the free three.ws API: no key, no account.
+Make me a 3D model of <a weathered brass diving helmet>. Use the three.ws API (free, but it needs a signed-in account: without one it answers `sign_in_required`).
 
  POST https://three.ws/api/3d/generate {"prompt": "<one subject, specific about material and style>"}
 

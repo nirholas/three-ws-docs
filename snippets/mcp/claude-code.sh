@@ -1,4 +1,4 @@
-# Free 3D Studio: no account, no key, no payment.
+# Free 3D Studio: connecting needs no key or payment; making a model needs a free three.ws account.
 claude mcp add --transport http three-ws-studio https://three.ws/api/mcp-studio
 
 # The account server (OAuth 2.1 on first use): avatars, agents, memory.

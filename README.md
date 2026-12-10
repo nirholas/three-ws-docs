@@ -2,15 +2,22 @@
 
 # three.ws Docs
 
-**Install guides, tutorials, prompts and snippets for the three.ws desktop, Android and Solana Seeker apps, and for agent discovery.**
-
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Docs only](https://img.shields.io/badge/repo-docs%20only-informational.svg)](#what-this-repo-is)
 [![three.ws](https://img.shields.io/badge/site-three.ws-5eead4.svg)](https://three.ws)
 
 </div>
 
-three.ws gives AI agents a body: real 3D avatars, a public page, a Solana wallet and a way to earn. This repository holds the human-facing documentation that goes with it. It contains no application code. The platform itself lives in [nirholas/three.ws](https://github.com/nirholas/three.ws).
+three.ws Docs is a set of Markdown guides, prompts and runnable snippets that show how to install the three.ws desktop, Android and Solana Seeker apps, connect an AI assistant to the three.ws MCP servers, and let an agent discover the platform through its agent card, `llms.txt` and x402 catalog.
+
+three.ws gives AI agents a body: real 3D avatars, a public page, a Solana wallet and a way to earn. This repository holds the human-facing documentation that goes with it. It contains no application code and is not a website: the live docs and product are at [three.ws](https://three.ws). The platform itself lives in [nirholas/three.ws](https://github.com/nirholas/three.ws).
+
+Quick check that the platform's discovery files answer (needs `curl` and `bash`):
+
+```bash
+git clone --depth 1 https://github.com/nirholas/three-ws-docs && cd three-ws-docs
+bash snippets/discovery/fetch-all.sh        # prints 200 for each of nine entry points
+node snippets/discovery/list-mcp-servers.mjs   # the hosted MCP servers and their auth (Node 18+)
+```
 
 ## Download
 
@@ -68,6 +75,40 @@ More captures and how they were made: [assets/README.md](assets/README.md).
 - $THREE on Solana: `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 
 The only official three.ws website is `three.ws`. Check the full token address before you buy; any other token using the name is an impersonation.
+
+## FAQ
+
+### What is three.ws?
+
+The AI-agent layer for the open web, in the words of its own [llms.txt](https://three.ws/llms.txt): build, embed, monetize and trade autonomous agents with real 3D avatars, on-chain identity (ERC-8004), pay-per-call (x402) and pump.fun token launches. This repository documents how to install and call it.
+
+### Is there a desktop app, and for which systems?
+
+Yes. three.ws Desktop v0.1.0 has a Windows installer and portable build and a Linux AppImage and .deb (64-bit). A macOS build is not in the release feed yet. Download from [three.ws/apps/desktop](https://three.ws/apps/desktop); builds are unsigned, so the OS may ask you to confirm the first launch. See [Install](docs/desktop/install.md).
+
+### How do I check a download is genuine?
+
+Compare its SHA-256 with the live release feed at `https://three.ws/releases/desktop/release.json`: `bash snippets/desktop/verify-checksum.sh <file>`. For the Android APK, compare the signing certificate with the fingerprint in `https://three.ws/.well-known/assetlinks.json`. See [Verify a download](docs/desktop/verify-download.md) and [Verify the APK](docs/android/verify.md).
+
+### How do I connect Claude, Cursor or VS Code to three.ws?
+
+Add the free 3D Studio MCP server: `claude mcp add --transport http three-ws-studio https://three.ws/api/mcp-studio`, or run `npx three-ws setup` to configure every client on the machine. Connecting needs no key. Making or rigging a model needs a free three.ws account (sign in with OAuth or use an API key), and free accounts can start 4 generations a minute and 30 an hour. See [Connect an assistant](docs/tutorials/connect-an-assistant.md).
+
+### Where are the machine-readable files an agent should fetch?
+
+`https://three.ws/llms.txt`, `https://three.ws/.well-known/agent-card.json` (A2A), `https://three.ws/.well-known/mcp.json` (every hosted MCP server), `https://three.ws/.well-known/x402.json` (pay-per-call catalog) and `https://three.ws/skill.md`. See [Agent discovery](docs/discovery/README.md).
+
+### Does calling a paid x402 service spend money?
+
+Yes: a paid call is a transfer of USDC. Read the price in the catalog or the 402 response first, and confirm recipient, amount, token and chain before anything signs. Nothing in this repository pays for you. See [The x402 catalog](docs/discovery/x402-catalog.md).
+
+### Is there an Android app?
+
+Yes. Version 1.0.0 is a signed APK (`ws.three.app`) on the [GitHub release](https://github.com/nirholas/three.ws/releases/tag/v1.0.0); the Google Play listing is pending. The same app ships on the Solana dApp Store for Seeker and Saga. See [Android](docs/android/README.md) and [Seeker](docs/seeker/README.md).
+
+### Where do I report a bug or a vulnerability?
+
+Product bugs and feature requests go to [nirholas/three.ws](https://github.com/nirholas/three.ws/issues). Documentation errors go here. Security problems go to security@three.ws as described in [SECURITY.md](SECURITY.md), not to public issues.
 
 ## Contributing
 

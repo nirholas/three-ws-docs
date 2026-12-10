@@ -20,4 +20,4 @@ Pick the surface that fits how you work. They all talk to the same platform, so 
 
 ## Using an assistant instead
 
-If you already work in Claude, ChatGPT, Cursor or VS Code, skip the UI. Connect the free 3D Studio server (no account, no key) and ask for what you want. The first two prompts in [Connect it to your Claude](prompts/setup.md) do the whole setup.
+If you already work in Claude, ChatGPT, Cursor or VS Code, skip the UI. Connect the free 3D Studio server (connecting needs no key; making a model needs a free three.ws account) and ask for what you want. The first two prompts in [Connect it to your Claude](prompts/setup.md) do the whole setup.

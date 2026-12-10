@@ -1,6 +1,6 @@
 # Prompt library
 
-Copy-paste prompts that make an assistant do real work on three.ws: connect the MCP servers, generate 3D models and avatars, embed them on a site, and use the agent economy. They are generated from the live library at [three.ws/prompts.json](https://three.ws/prompts.json), so they match what the platform ships today.
+Copy-paste prompts that make an assistant do real work on three.ws: connect the MCP servers, generate 3D models and avatars, embed them on a site, and use the agent economy. They are generated from the live library at [three.ws/prompts.json](https://three.ws/prompts.json), so they match what the platform ships today. One correction against the live server (2026-12-10): wherever a prompt says the studio needs no account, read it as "connecting needs no account; making or rigging a model needs a free three.ws account".
 
 | Category | Prompts | What it covers |
 |---|---|---|

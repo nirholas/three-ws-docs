@@ -1,11 +1,11 @@
 ---
 name: three-ws-3d-studio
-description: Generate a 3D model or rigged avatar with the free three.ws 3D Studio (no key, no account) through its MCP server or its REST endpoint. Use when a user wants a GLB from a text prompt or a reference image.
+description: Generate a 3D model or rigged avatar with the free three.ws 3D Studio through its MCP server or its REST endpoint (connecting needs no key; making a model needs a free three.ws account). Use when a user wants a GLB from a text prompt or a reference image.
 ---
 
 # three.ws 3D Studio
 
-The free studio needs no key, no account and no payment. This plugin registers it as the MCP server `three-ws-studio` at `https://three.ws/api/mcp-studio` (Streamable HTTP). Without the plugin:
+The free studio needs no key and no payment to connect, and a free three.ws account (OAuth sign-in or an API key) to make a model; without one it answers `sign_in_required`. This plugin registers it as the MCP server `three-ws-studio` at `https://three.ws/api/mcp-studio` (Streamable HTTP). Without the plugin:
 
 ```bash
 claude mcp add --transport http three-ws-studio https://three.ws/api/mcp-studio

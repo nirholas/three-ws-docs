@@ -14,7 +14,7 @@ One prompt that installs the free MCP server and proves it works by generating a
 ```text
 Connect the free three.ws 3D Studio to this session so you can make 3D models for me.
 
-It is a remote MCP server with no account, no API key and no payment:
+It is a remote MCP server. Connecting needs no API key and no payment, and making a model needs a free three.ws account (sign in with OAuth when asked):
 
  claude mcp add --transport http three-ws-studio https://three.ws/api/mcp-studio
 

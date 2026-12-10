@@ -4,7 +4,7 @@
 
 ## 1. Add the free studio
 
-No account, no key, no payment.
+Connecting and searching the asset catalog need no account, no key and no payment. Making or rigging a model needs a free three.ws account (OAuth sign-in or an API key), and the studio answers `sign_in_required` without one. Free accounts can start 4 generations a minute and 30 an hour (from the `forge_free` tool description, checked 2026-12-10).
 
 Claude Code:
 
