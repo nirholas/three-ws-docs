@@ -1,0 +1,39 @@
+# three.ws Docs
+
+> Markdown guides, prompts and runnable snippets for three.ws: install the desktop, Android and Solana Seeker apps, connect an AI assistant to the three.ws MCP servers, and let an agent discover the platform through its agent card, llms.txt and x402 catalog.
+
+This repository is documentation only: no application code, no build step, and not a website. The product and its live docs are at https://three.ws; the platform source and product issues are in https://github.com/nirholas/three.ws. Snippets are shell and Node 18+ scripts that make read-only GET requests. It also holds a Claude Code plugin, `three-ws-guide` (`plugins/three-ws-guide/`, marketplace file `.claude-plugin/marketplace.json`), that adds the three.ws 3D Studio MCP server and two skills. Apache-2.0.
+
+## Docs
+
+- [README](https://github.com/nirholas/three-ws-docs/blob/HEAD/README.md): downloads, contents, FAQ
+- [Download](https://github.com/nirholas/three-ws-docs/blob/HEAD/README.md#download): every platform and where to get it
+- [FAQ](https://github.com/nirholas/three-ws-docs/blob/HEAD/README.md#faq)
+- [Getting started](https://github.com/nirholas/three-ws-docs/blob/HEAD/docs/getting-started.md)
+- [Desktop app](https://github.com/nirholas/three-ws-docs/blob/HEAD/docs/desktop/README.md): install, first run, companion, tray panel, local agents, troubleshooting, verify a download
+- [Android app](https://github.com/nirholas/three-ws-docs/blob/HEAD/docs/android/README.md): install, verify the APK, how it works
+- [Solana Seeker app](https://github.com/nirholas/three-ws-docs/blob/HEAD/docs/seeker/README.md): dApp Store install, Seed Vault sign-in, genesis verification
+- [Agent discovery](https://github.com/nirholas/three-ws-docs/blob/HEAD/docs/discovery/README.md): well-known files, agent card, MCP directory, llms.txt, x402 catalog, skills
+- [Prompt library](https://github.com/nirholas/three-ws-docs/blob/HEAD/docs/prompts/README.md): copies of the live library at https://three.ws/prompts.json
+- [Tutorials](https://github.com/nirholas/three-ws-docs/blob/HEAD/docs/tutorials/README.md): first agent, connect an assistant, embed an avatar, install the desktop app, discover as an agent
+- [Snippets](https://github.com/nirholas/three-ws-docs/blob/HEAD/snippets/README.md): embed markup, MCP client configs, discovery fetches, checksum check
+- [AGENTS.md](https://github.com/nirholas/three-ws-docs/blob/HEAD/AGENTS.md): guidance for coding agents
+- [CONTRIBUTING.md](https://github.com/nirholas/three-ws-docs/blob/HEAD/CONTRIBUTING.md)
+- [CHANGELOG.md](https://github.com/nirholas/three-ws-docs/blob/HEAD/CHANGELOG.md)
+
+## three.ws machine-readable entry points
+
+- https://three.ws/llms.txt
+- https://three.ws/.well-known/agent-card.json (A2A agent card)
+- https://three.ws/.well-known/mcp.json (every hosted MCP server)
+- https://three.ws/.well-known/x402.json (pay-per-call catalog)
+- https://three.ws/skill.md
+
+## Project
+
+- [Source](https://github.com/nirholas/three-ws-docs)
+- [Issues](https://github.com/nirholas/three-ws-docs/issues): documentation errors; product bugs go to https://github.com/nirholas/three.ws/issues
+- [Discussions](https://github.com/nirholas/three-ws-docs/discussions)
+- [Homepage](https://three.ws)
+- [three.ws](https://three.ws): the platform this documents
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)
